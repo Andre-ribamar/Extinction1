@@ -1,0 +1,64 @@
+{
+  "T05": {
+    "id": "02f459db-dd45-4af2-b084-02c877080178",
+    "status": 201,
+    "details": "Vínculo automático registrado\n\nOnça-pintada\n\nEscore do modelo 73,47% · limiar de 70%",
+    "image": "/api/media/photos/9441b456-1de8-4114-84c5-14e2c33b692c/02f459db-dd45-4af2-b084-02c877080178.jpg",
+    "meeting_location": null,
+    "map_point": null,
+    "image_inference": {
+      "label": "jaguar, panther, Panthera onca, Felis onca",
+      "model": "mobilenet-v2-imagenet-1.0-224",
+      "reason": null,
+      "status": "linked",
+      "confidence": 0.7347240447998047,
+      "species_id": "onca"
+    },
+    "validated_by": null,
+    "speciesCount": 1
+  },
+  "T06": {
+    "id": "46bb06e0-597b-4373-b668-2c1807ea21fd",
+    "status": 201,
+    "details": "Identificação pendente\n\njaguar\n\nEscore do modelo 67,77% · limiar de 70%\n\nO escore ficou abaixo de 70%.",
+    "image": "/api/media/photos/9441b456-1de8-4114-84c5-14e2c33b692c/46bb06e0-597b-4373-b668-2c1807ea21fd.jpg",
+    "meeting_location": null,
+    "map_point": null,
+    "image_inference": {
+      "label": "jaguar, panther, Panthera onca, Felis onca",
+      "model": "mobilenet-v2-imagenet-1.0-224",
+      "reason": "low_score",
+      "status": "pending",
+      "confidence": 0.6776838898658752,
+      "species_id": null
+    },
+    "validated_by": null,
+    "speciesCount": 0
+  },
+  "T07": {
+    "embedded_browser": "Chromium",
+    "navigatorOnLineDuringSave": false,
+    "queue": 1,
+    "afterQueue": 0,
+    "afterDb": 1,
+    "identicalPhotos": 1
+  },
+  "T08": {
+    "embedded_browser": "Chromium",
+    "navigatorOnLineDuringSave": false,
+    "queue": 100,
+    "rejected101st": true,
+    "replyToFirst": 201,
+    "afterLostConfirmation": {
+      "queue": 100,
+      "db": 1
+    },
+    "afterRetry": {
+      "queue": 0,
+      "db": 100,
+      "distinct": 100
+    },
+    "identicalPhotos": 100
+  },
+  "browserVersion": "158.0.8127.0"
+}

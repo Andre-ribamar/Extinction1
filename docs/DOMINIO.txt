@@ -1,0 +1,85 @@
+EXTINCTION1 — ATIVAR O DOMÍNIO
+Consulta realizada em 27/10/2026.
+
+SITE PUBLICADO
+https://extinction1.andrerbm2005.chatgpt.site
+
+DOMÍNIO DESEJADO
+https://www.extinction1.com.br
+https://extinction1.com.br
+
+Situação: o aplicativo está publicado no endereço provisório. A conexão dos dois
+nomes acima foi preparada, mas está pendente de registro e configuração do DNS.
+O domínio apareceu disponível na consulta ao Registro.br; isso não reserva o nome.
+
+1. REGISTRAR O DOMÍNIO
+Abra a página oficial:
+https://registro.br/novo-dominio/?fqdn=extinction1.com.br
+Conclua o cadastro do titular, o pedido e o pagamento na sua conta.
+Preço anunciado pelo Registro.br na consulta: R$ 40,00 por 1 ano.
+Fonte: https://registro.br/dominio/
+O registro ainda não foi realizado.
+
+2. CONFIGURAR O DNS
+Depois que o domínio estiver registrado, abra a administração dele no Registro.br
+e use o editor de zona DNS em modo avançado, caso utilize o DNS do Registro.br.
+Se você escolher outro provedor de DNS, crie os mesmos registros nesse provedor.
+
+Os nomes curtos abaixo são relativos à zona extinction1.com.br.
+Para os dois registros A, deixe o campo Nome vazio no Registro.br.
+Se o seu provedor exigir nomes completos, use o campo Nome completo.
+
+Registro 1
+Tipo: CNAME
+Nome: www
+Nome completo: www.extinction1.com.br
+Valor: custom-domains.chatgpt.site.
+
+Registro 2
+Tipo: A
+Nome: (deixe em branco)
+Nome completo: extinction1.com.br
+Valor: 162.159.143.30
+
+Registro 3
+Tipo: A
+Nome: (deixe em branco)
+Nome completo: extinction1.com.br
+Valor: 172.66.3.26
+
+Registro 4
+Tipo: TXT
+Nome: _openai-site-verification.www
+Nome completo: _openai-site-verification.www.extinction1.com.br
+Valor: openai-site-verification=0pAY4kCCgThA0jTY7U1dzvoeWkqMVX-GvdMpDf0iL3w
+
+Registro 5
+Tipo: TXT
+Nome: _cf-custom-hostname.www
+Nome completo: _cf-custom-hostname.www.extinction1.com.br
+Valor: e3c96c3e-ea75-4595-bd80-e92fa5a96ad5
+
+Registro 6
+Tipo: TXT
+Nome: _openai-site-verification
+Nome completo: _openai-site-verification.extinction1.com.br
+Valor: openai-site-verification=e4sJ82lLeDb50WJIFm6QCEA0DdK7rsmMqtsWgDAC47w
+
+Registro 7
+Tipo: TXT
+Nome: _cf-custom-hostname
+Nome completo: _cf-custom-hostname.extinction1.com.br
+Valor: 282a1ecf-8fa1-4040-9bcc-ae278d65e466
+
+Use o TTL padrão do provedor.
+Copie os valores TXT exatamente. Em editores de formulários, normalmente não é
+necessário adicionar aspas. O ponto final no destino CNAME indica um nome completo.
+
+3. VALIDAR A CONEXÃO
+Salve os registros. O provedor de DNS pode levar algum tempo para propagar a mudança.
+Depois, retorne a esta conversa e informe que o domínio foi registrado e o DNS salvo.
+Será necessário conferir a validação dos dois nomes e a emissão do certificado HTTPS.
+O domínio só deve ser considerado ativo depois dessa confirmação.
+
+Enquanto isso, o aplicativo pode ser usado no endereço provisório acima.
+

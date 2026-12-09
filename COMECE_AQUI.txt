@@ -1,0 +1,52 @@
+EXTINCTION1 | DEMONSTRAÇÃO DO ROTEIRO DE AVALIAÇÃO
+Código 3.1.0 | Roteiro de André Ribamar Martins da Silva
+
+PARA ABRIR A DEMONSTRAÇÃO
+
+1. Instale o Node.js 24 LTS. Extraia todo o ZIP antes de abrir o aplicativo.
+2. No Windows de 64 bits (x64), clique duas vezes em DEMONSTRAR_WINDOWS.bat.
+   Ele confere o Node.js, instala as dependências e inicia o banco local e o app.
+   Em um terminal na pasta Extinction1, a alternativa é rodar:
+        npm ci
+        npm run build
+        npm run demo
+3. Abra http://127.0.0.1:3100 no navegador. Deixe o primeiro terminal aberto.
+   A instalação inicial usa internet. Os pesos do modelo estão na pasta models.
+   Depois da instalação, o servidor, o reconhecimento e o banco rodam localmente.
+4. Entre com uma conta de demonstração cadastrada na tela, com dados fictícios
+   (por exemplo, Observador Avaliação e observador-avaliacao@example.test).
+
+PARA APRESENTAR
+
+1. Em outro terminal na pasta Extinction1, rode:
+        npm run demo -- --consulta
+   Mostre a quantidade de avistamentos com título começando por “AVAL ”.
+2. Abra as ferramentas do navegador (F12), aba Rede/Network. Abra Novo registro.
+   Confira a data e hora, deixe a espécie e o local em branco e preencha o título.
+3. T05: use demonstracao/fotos/onca-vinculo.jpg e título AVAL T05 | Onça.
+   Publique. Veja o vínculo com onça-pintada e o escore de 73,47% (aprox.).
+   Se o modal de detalhes for fechado, abra a publicação no Feed.
+4. Na aba Rede, clique no POST /api/posts e abra Resposta/Response. Aponte o
+   identificador e image_inference. Rode a consulta novamente e procure o mesmo ID.
+5. T06: use demonstracao/fotos/onca-pendente.jpg e título AVAL T06 | Onça.
+   Veja o escore de 67,77% (aprox.) e o aviso “Identificação pendente”.
+   A consulta mostra uma nova linha com referência à foto e sem espécie vinculada.
+6. Mostre lib/api.ts (publicação), lib/image-inference.ts (regra de 70%),
+   models/mobilenet-v2/model.json (modelo) e demonstracao/consulta.sql (banco).
+   docs/evidencias-finalizacao.json contém os dez resultados desta revisão.
+
+As publicações de ensaio ficam no banco local. Para a apresentação, use títulos
+distintos (por exemplo, AVAL T05 AULA) e acompanhe a diferença na contagem.
+Ao terminar, feche a demonstração com Ctrl+C no primeiro terminal.
+
+TESTES OPCIONAIS
+
+Com a demonstração fechada, rode npm run demo -- --verificar para repetir
+os dez cenários em um esquema de teste. O resultado fica em
+demo-data/evidencias-avaliacao-execucao.json.
+
+SUPABASE
+
+A configuração está em .env.example, README.md e docs/PUBLICACAO.md.
+A demonstração usa PostgreSQL em localhost, com dados separados em demo-data.
+Use npm start com uma URI PostgreSQL do Supabase para executar contra esse serviço.

@@ -1,0 +1,188 @@
+[
+  {
+    "key": "guara",
+    "scientific": "Chrysocyon brachyurus",
+    "taxonId": 42091,
+    "photo": {
+      "id": 698951231,
+      "license_code": "cc-by-nc",
+      "attribution": "(c) Leandro Rezende, some rights reserved (CC BY-NC), uploaded by Leandro Rezende",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698951231/square.jpg",
+      "original_dimensions": {
+        "height": 1365,
+        "width": 2048
+      },
+      "flags": [],
+      "attribution_name": "Leandro Rezende",
+      "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698951231/square.jpg",
+      "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698951231/medium.jpg"
+    },
+    "conservation": {
+      "id": 15918,
+      "place_id": null,
+      "source_id": 15286,
+      "user_id": null,
+      "authority": "IUCN Red List",
+      "status": "nt",
+      "status_name": "near threatened",
+      "geoprivacy": "obscured",
+      "iucn": 20
+    },
+    "source": "https://www.inaturalist.org/taxa/42091"
+  },
+  {
+    "key": "mico",
+    "scientific": "Leontopithecus rosalia",
+    "taxonId": 43396,
+    "photo": {
+      "id": 4910030,
+      "license_code": "cc-by-nc",
+      "attribution": "(c) Giverny, some rights reserved (CC BY-NC), uploaded by Giverny",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4910030/square.jpg",
+      "original_dimensions": {
+        "height": 1365,
+        "width": 2048
+      },
+      "flags": [],
+      "attribution_name": "Giverny",
+      "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4910030/square.jpg",
+      "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4910030/medium.jpg"
+    },
+    "conservation": {
+      "id": 16570,
+      "place_id": null,
+      "source_id": 15286,
+      "user_id": null,
+      "authority": "IUCN Red List",
+      "status": "en",
+      "status_name": "endangered",
+      "geoprivacy": "obscured",
+      "iucn": 40
+    },
+    "source": "https://www.inaturalist.org/taxa/43396"
+  },
+  {
+    "key": "onca",
+    "scientific": "Panthera onca",
+    "taxonId": 41970,
+    "photo": {
+      "id": 9869287,
+      "license_code": "cc-by-nc",
+      "original_dimensions": {
+        "width": 2048,
+        "height": 1366
+      },
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9869287/square.jpg",
+      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC)",
+      "flags": [],
+      "moderator_actions": [],
+      "hidden": false,
+      "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9869287/medium.jpg"
+    },
+    "conservation": {
+      "id": 15881,
+      "place_id": null,
+      "source_id": 15286,
+      "user_id": null,
+      "authority": "IUCN Red List",
+      "status": "nt",
+      "status_name": "near threatened",
+      "geoprivacy": "obscured",
+      "iucn": 20
+    },
+    "source": "https://www.inaturalist.org/taxa/41970"
+  },
+  {
+    "key": "arara",
+    "scientific": "Anodorhynchus hyacinthinus",
+    "taxonId": 18938,
+    "photo": {
+      "id": 144156185,
+      "license_code": "cc-by-nc",
+      "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC), uploaded by Paul Donahue",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144156185/square.jpg",
+      "original_dimensions": {
+        "height": 716,
+        "width": 900
+      },
+      "flags": [],
+      "attribution_name": "Paul Donahue",
+      "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144156185/square.jpg",
+      "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144156185/medium.jpg"
+    },
+    "conservation": {
+      "id": 7701,
+      "place_id": null,
+      "source_id": 37,
+      "user_id": null,
+      "authority": "IUCN Red List",
+      "status": "vu",
+      "status_name": "vulnerable",
+      "geoprivacy": "obscured",
+      "iucn": 30
+    },
+    "source": "https://www.inaturalist.org/taxa/18938"
+  },
+  {
+    "key": "tamandua",
+    "scientific": "Myrmecophaga tridactyla",
+    "taxonId": 47107,
+    "photo": {
+      "id": 108811809,
+      "license_code": "cc-by-nc",
+      "attribution": "(c) Andy Jones, some rights reserved (CC BY-NC), uploaded by Andy Jones",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108811809/square.jpg",
+      "original_dimensions": {
+        "height": 1365,
+        "width": 2048
+      },
+      "flags": [],
+      "attribution_name": "Andy Jones",
+      "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108811809/square.jpg",
+      "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108811809/medium.jpg"
+    },
+    "conservation": {
+      "id": 18970,
+      "place_id": null,
+      "source_id": 15286,
+      "user_id": null,
+      "authority": "IUCN Red List",
+      "status": "vu",
+      "status_name": "vulnerable",
+      "geoprivacy": "obscured",
+      "iucn": 30
+    },
+    "source": "https://www.inaturalist.org/taxa/47107"
+  },
+  {
+    "key": "araucaria",
+    "scientific": "Araucaria angustifolia",
+    "taxonId": 83168,
+    "photo": {
+      "id": 137390769,
+      "license_code": "cc-by-nc",
+      "original_dimensions": {
+        "width": 356,
+        "height": 376
+      },
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137390769/square.jpeg",
+      "attribution": "(c) Mauro Berazategui, some rights reserved (CC BY-NC)",
+      "flags": [],
+      "moderator_actions": [],
+      "hidden": false,
+      "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137390769/medium.jpeg"
+    },
+    "conservation": {
+      "id": 24591,
+      "place_id": null,
+      "source_id": 4,
+      "user_id": null,
+      "authority": "IUCN Red List",
+      "status": "cr",
+      "status_name": "critically endangered",
+      "geoprivacy": null,
+      "iucn": 50
+    },
+    "source": "https://www.inaturalist.org/taxa/83168"
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "version": "3.1.0",
+  "node": "v26.13.1",
+  "server_version": "17.12",
+  "boundary": {
+    "score70": "linked",
+    "score69": "pending"
+  },
+  "evidence": [
+    {
+      "test": "T01",
+      "http": 201,
+      "before": 0,
+      "after": 1,
+      "id": "fa06607b-b42c-4242-9f13-0d38b8caf9cd",
+      "location": null,
+      "point": null,
+      "mediaHttp": 200,
+      "mediaSha256": "d7769cb476ac2aa2b313c1969ece1beaece187eb1631a855a7c9954a9aa54462",
+      "feedHasSameId": true,
+      "species": [
+        "onca"
+      ]
+    },
+    {
+      "test": "T02",
+      "http": 400,
+      "message": "Formato inválido. Envie uma imagem JPG ou PNG.",
+      "before": 1,
+      "after": 1,
+      "invalidRows": 0
+    },
+    {
+      "test": "T03",
+      "http": 201,
+      "id": "2d3c7486-8b96-4eb8-8a2d-d92689e4d1f9",
+      "location": "Parque da Cidade, Brasília",
+      "point": null,
+      "emptyCase": null,
+      "submittedLength": 201,
+      "storedLength": 200
+    },
+    {
+      "test": "T04",
+      "http": 403,
+      "message": "Somente o autor pode editar este registro.",
+      "id": "2d3c7486-8b96-4eb8-8a2d-d92689e4d1f9",
+      "before": "Parque da Cidade, Brasília",
+      "after": "Parque da Cidade, Brasília"
+    },
+    {
+      "test": "T05",
+      "http": 201,
+      "id": "dac178cc-efad-4c20-b17d-2e2c42b47042",
+      "source": "onca-vinculo.jpg",
+      "elapsed": 1518,
+      "elapsedType": "Tempo total HTTP desta execução em milissegundos",
+      "sha256": "d7769cb476ac2aa2b313c1969ece1beaece187eb1631a855a7c9954a9aa54462",
+      "inference": {
+        "label": "jaguar, panther, Panthera onca, Felis onca",
+        "model": "mobilenet-v2-imagenet-1.0-224",
+        "reason": null,
+        "status": "linked",
+        "confidence": 0.7347240447998047,
+        "species_id": "onca"
+      },
+      "species": [
+        "onca"
+      ],
+      "validatedBy": null,
+      "mediaPath": "/api/media/photos/4b9d6542-b89b-493c-b8ff-9f4f529e5f04/dac178cc-efad-4c20-b17d-2e2c42b47042.jpg",
+      "detailsHttp": 200
+    },
+    {
+      "test": "T06",
+      "http": 201,
+      "id": "0248dcc5-abf9-413f-a8f4-645e8743a231",
+      "source": "onca-pendente.jpg",
+      "elapsed": 617,
+      "elapsedType": "Tempo total HTTP desta execução em milissegundos",
+      "sha256": "db4064a991a75d7f71b7f3b7963faf67c8c117a4a6998733c3c82f4eee060381",
+      "inference": {
+        "label": "jaguar, panther, Panthera onca, Felis onca",
+        "model": "mobilenet-v2-imagenet-1.0-224",
+        "reason": "low_score",
+        "status": "pending",
+        "confidence": 0.6776838898658752,
+        "species_id": null
+      },
+      "species": [],
+      "validatedBy": null,
+      "mediaPath": "/api/media/photos/4b9d6542-b89b-493c-b8ff-9f4f529e5f04/0248dcc5-abf9-413f-a8f4-645e8743a231.jpg",
+      "detailsHttp": 200
+    },
+    {
+      "test": "T07",
+      "beforeQueue": 1,
+      "beforeDb": 0,
+      "afterQueue": 0,
+      "afterDb": 1,
+      "photoIntact": true
+    },
+    {
+      "test": "T08",
+      "beforeQueue": 100,
+      "rejected101st": true,
+      "otherAccountQueue": 0,
+      "interruptedQueue": 100,
+      "interruptedDb": 1,
+      "afterQueue": 0,
+      "afterDb": 100,
+      "distinct": 100
+    },
+    {
+      "test": "T09",
+      "loginHttp": 200,
+      "meHttp": 200,
+      "writeHttp": 201,
+      "hashBcrypt": true,
+      "plainPasswordInJson": false,
+      "httpOnly": true,
+      "sameSite": "Lax",
+      "linkedToAuthenticatedAccount": true
+    },
+    {
+      "test": "T10",
+      "http": 401,
+      "message": "Entre na sua conta para continuar.",
+      "databaseRows": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+'use client';
+import { useMemo, useState } from 'react';
+import { ArrowUpRight, Compass, Leaf, MapPin, Navigation, Sparkles } from 'lucide-react';
+import type { MappedPost, Post, Species } from '@/lib/catalog';
+import { Photo } from './bio-primitives';
+import BioMap from './bio-map';
+type Position = { latitude: number; longitude: number; accuracy: number };
+function distance(a: Position, p: MappedPost) {
+  const [lat, lon] = p.map_point;
+  const r = Math.PI / 180;
+  const h = Math.sin((lat-a.latitude)*r/2)**2 + Math.cos(a.latitude*r)*Math.cos(lat*r)*Math.sin((lon-a.longitude)*r/2)**2;
+  return 6371*2*Math.atan2(Math.sqrt(h),Math.sqrt(Math.max(0,1-h)));
+}
+export default function ExploreView({ posts, species, onPost, onEncounter, focus }: {posts: MappedPost[]; species: Species[]; onPost: (post: Post) => void; onEncounter: (species: Species) => void; focus?: [number,number]}) {
+  const [position, setPosition] = useState<Position | null>(null);
+  const [nearby, setNearby] = useState(false);
+  const ordered = useMemo(() => nearby && position ? [...posts].sort((a,b) => distance(position,a)-distance(position,b)) : posts, [posts, nearby, position]);
+  return <div className="explore-page"><section className="explore-banner"><div><span><span className="live-dot"/> MODO EXPLORAÇÃO</span><h2>Tem um mundo<br/><em>para descobrir.</em></h2><p>Encontre registros no mapa e leve conhecimento para sua coleção.</p></div><div className="radar-art" aria-hidden="true"><i/><i/><i/><span><Compass size={40}/></span><b className="radar-leaf"><Leaf size={18}/></b><b className="radar-spark"><Sparkles size={17}/></b></div></section><div className="explore-toolbar"><span><MapPin size={17}/><strong>{posts.length}</strong> registros no mapa</span><button className={nearby ? 'active' : ''} disabled={!position} onClick={() => setNearby(!nearby)} title={position ? 'Ordenar pela distância ao seu GPS' : 'Ative Minha localização no mapa'}><Navigation size={15}/>{position ? nearby ? 'Por distância' : 'Ordenar por distância' : 'Ative seu GPS no mapa'}</button></div><div className="play-map"><BioMap posts={posts} species={species} onSelect={onPost} onEncounter={onEncounter} focus={focus} onLocation={p => {setPosition(p);setNearby(true);}}/>{position && <div className="gps-active"><span className="live-dot"/>GPS ativo · precisão aproximada de {Math.round(position.accuracy)} m</div>}</div><div className="explore-section-title"><div><span className="social-kicker">PRIMEIRO, A CURIOSIDADE</span><h3>Encontros da expedição</h3></div><span>+40 XP por nova carta</span></div><div className="encounter-strip">{species.map(s => <button key={s.id} onClick={() => onEncounter(s)}><Photo src={s.photo} alt={s.common}/><div><small>{s.biome}</small><strong>{s.common}</strong><span><Sparkles size={12}/>Conhecer e colecionar</span></div><ArrowUpRight size={17}/></button>)}</div><div className="explore-section-title"><div><span className="social-kicker">PELOS OLHARES DA COMUNIDADE</span><h3>Pontos compartilhados</h3></div><span>{position && nearby ? 'Ordenados pelo GPS' : 'Mais recentes'}</span></div><div className="explore-posts">{ordered.map(p => <button className="explore-post" key={p.id} onClick={() => onPost(p)}><Photo src={p.image} alt={p.title}/><span><strong>{p.title}</strong><small><MapPin size={11}/>{p.meeting_location || 'Local no mapa'}{position ? ' · '+distance(position,p).toLocaleString('pt-BR',{maximumFractionDigits:1})+' km' : ''}</small><em>{p.is_demo ? 'Exemplo fictício' : 'Observação da comunidade'}</em></span><ArrowUpRight size={17}/></button>)}</div>{!posts.length && <div className="panel">Nenhum ponto corresponde aos filtros. Experimente limpar a pesquisa.</div>}<p className="collection-note">O mapa utiliza limites geográficos de referência. Pontos marcados como exemplo são fictícios e não indicam animais presentes no local. Sua posição de GPS é usada apenas neste dispositivo para centralizar e ordenar os registros.</p></div>;
+}

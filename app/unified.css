@@ -1,0 +1,99 @@
+/* Identidade única para as quatro áreas do BioElo. */
+.unified-app .main-content { max-width: 1580px; margin: 0 auto; }
+.unified-app .community-sidebar { border-right: 1px solid #dce6df; }
+.unified-app .page-intro h1 { letter-spacing: -.035em; }
+.area-inicio .page-intro { margin-bottom: 18px; }
+.unified-home { display: grid; gap: 28px; }
+.unified-hero { display: grid; grid-template-columns: 1.13fr 1fr; overflow: hidden; min-height: 340px; border-radius: 20px; background: #e6efe5; border: 1px solid #d4e3d5; }
+.unified-hero > div:first-child { display: flex; flex-direction: column; justify-content: center; padding: 38px; align-items: flex-start; }
+.hero-kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 10px; letter-spacing: .13em; color: #416653; font-weight: 700; }
+.unified-hero h2 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(32px,3.3vw,48px); line-height: 1.08; letter-spacing: -.035em; margin: 20px 0 16px; color: #143d2b; }
+.unified-hero p { max-width: 425px; color: #466150; font-size: 14px; line-height: 1.75; margin: 0; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.hero-actions button { min-height: 42px; }
+.hero-photo { position: relative; min-height: 300px; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+.hero-photo:after { content: ''; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, #092217bb); pointer-events: none; }
+.hero-photo > span { position: absolute; z-index: 1; bottom: 25px; left: 24px; right: 24px; color: #fff; font-family: Georgia, serif; font-size: 19px; }
+.module-shortcuts { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; }
+.module-shortcuts > button { text-align: left; border: 1px solid #dce6df; border-radius: 15px; padding: 20px; background: #fff; transition: transform .18s, border-color .18s, box-shadow .18s; }
+.module-shortcuts > button:hover { border-color: #91b49b; transform: translateY(-3px); box-shadow: 0 8px 22px #234a2e0c; }
+.module-shortcuts > button:focus-visible { outline: 3px solid #298151; outline-offset: 3px; }
+.module-top { display: flex; align-items: center; justify-content: space-between; color: #276d47; margin-bottom: 18px; }
+.module-top svg:last-child { color: #81978a; }
+.module-shortcuts > button:nth-child(2) .module-top { color: #35668c; }
+.module-shortcuts > button:nth-child(3) .module-top { color: #996d37; }
+.module-shortcuts > button:nth-child(4) .module-top { color: #795c89; }
+.module-shortcuts small { font-size: 10px; text-transform: uppercase; letter-spacing: .12em; color: #6e8577; font-weight: 700; }
+.module-shortcuts h3 { font-size: 15px; line-height: 1.4; margin: 7px 0; color: #203d2b; }
+.module-shortcuts p { margin: 0; color: #6b7c71; font-size: 12px; line-height: 1.65; }
+.unified-columns { display: grid; grid-template-columns: minmax(0,1fr) 290px; gap: 24px; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 2px 0 18px; }
+.section-heading .eyebrow { font-size: 9px; }
+.section-heading h2 { font-size: 22px; font-family: Georgia,serif; margin: 5px 0 0; color: #203d2b; }
+.section-heading .text-button { display: flex; align-items: center; gap: 5px; font-size: 12px; white-space: nowrap; }
+.home-posts { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.home-post { text-align: left; border: 1px solid #dce6df; border-radius: 15px; overflow: hidden; background: #fff; }
+.home-post:hover h3 { color: #28794d; }
+.home-post-photo { height: 200px; position: relative; overflow: hidden; }
+.home-post-photo img { height: 100%; width: 100%; object-fit: cover; transition: transform .3s; }
+.home-post:hover img { transform: scale(1.035); }
+.sample-label { position: absolute; bottom: 10px; left: 10px; border-radius: 5px; background: #fffde9ed; color: #64552f; font-size: 10px; padding: 4px 7px; }
+.home-post-body { padding: 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 7px; }
+.home-post-body small { display: flex; align-items: center; gap: 4px; color: #61786a; font-size: 11px; }
+.home-post-body h3 { font-size: 16px; color: #203d2b; margin: 0; font-weight: 650; line-height: 1.35; }
+.home-post-body > span { font-size: 12px; color: #6b7c71; }
+.home-aside { display: grid; align-content: start; gap: 18px; }
+.personal-overview { background: #edf3ed; }
+.personal-overview h3 { font-family: Georgia,serif; font-size: 23px; margin: 10px 0 12px; }
+.personal-overview p { font-size: 13px; line-height: 1.7; color: #617465; }
+.personal-overview button { width: 100%; }
+.overview-numbers { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 20px 0; }
+.overview-numbers > div { display: flex; flex-direction: column; }
+.overview-numbers strong { font-size: 27px; color: #1f5a36; }
+.overview-numbers span { font-size: 11px; color: #748276; }
+.draft-shortcut { display: flex; gap: 6px; align-items: center; margin-top: 14px; font-size: 12px; color: #7d6429; }
+.home-species button { text-align: left; width: 100%; display: grid; justify-items: start; gap: 7px; margin-top: 14px; }
+.home-species img { width: 100%; height: 180px; border-radius: 10px; object-fit: cover; }
+.home-species button h3 { margin: 5px 0 0; }
+.home-species em { font-size: 12px; color: #7b887d; margin-bottom: 4px; }
+.unified-app .atlas-metrics { border-radius: 14px; margin-bottom: 20px; }
+.unified-app.area-mapa .page-intro .eyebrow { color: #35668c; }
+.unified-app.area-campo .page-intro .eyebrow { color: #996d37; }
+.unified-app.area-enciclopedia .page-intro .eyebrow { color: #795c89; }
+.unified-app .app-footer { flex-wrap: wrap; gap: 8px 24px; line-height: 1.5; }
+@media (min-width: 1450px) { .unified-hero { min-height: 390px; } }
+@media (max-width: 1250px) {
+  .unified-columns { grid-template-columns: minmax(0,1fr) 250px; gap: 18px; }
+  .module-shortcuts > button { padding: 16px; }
+  .unified-hero > div:first-child { padding: 28px; }
+}
+@media (max-width: 1050px) {
+  .module-shortcuts { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .unified-columns { grid-template-columns: 1fr; }
+  .home-aside { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 650px) {
+  .unified-hero { grid-template-columns: 1fr; }
+  .unified-hero > div:first-child { padding: 26px 22px; }
+  .unified-hero h2 { font-size: 37px; }
+  .hero-photo { min-height: 230px; }
+  .module-shortcuts { gap: 10px; }
+  .module-shortcuts > button { padding: 14px; }
+  .module-shortcuts h3 { font-size: 14px; }
+  .module-shortcuts p { font-size: 11px; }
+  .module-top { margin-bottom: 14px; }
+  .home-posts { gap: 12px; }
+  .home-post-photo { height: 155px; }
+  .home-post-body { padding: 12px; }
+  .home-post-body h3 { font-size: 14px; }
+  .home-aside { grid-template-columns: 1fr; }
+  .unified-home { gap: 22px; }
+  .section-heading h2 { font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .module-shortcuts > button, .home-post-photo img { transition: none; } }
+
+
+.live-map.leaflet-container { background: #dae8e9; }
+.country-label { background: transparent; border: 0; box-shadow: none; color: #55745d; font-size: 11px; font-weight: 600; letter-spacing: .05em; }
+.country-label:before { display: none; }

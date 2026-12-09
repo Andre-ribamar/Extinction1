@@ -1,0 +1,17 @@
+services:
+  extinction1:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - extinction1_data:/app/data
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      NODE_ENV: production
+      DATA_DIR: /app/data
+    restart: unless-stopped
+
+volumes:
+  extinction1_data:
+

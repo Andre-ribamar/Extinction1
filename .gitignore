@@ -1,0 +1,37 @@
+# Dependências e saída do build
+node_modules/
+dist/
+server/api-bundle.mjs
+*.tsbuildinfo
+coverage/
+.npm-cache/
+.npm-install-cache/
+
+# Configuração local e credenciais
+.env
+.env.*
+!.env.example
+.envrc
+.npmrc
+.netrc
+.git-credentials
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.vercel/
+
+# Bancos, mídia e resultados das execuções locais
+data/
+demo-data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.zip
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db

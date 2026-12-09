@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-23",
+  "database": "PostgreSQL 17.12 local",
+  "typescript": "passed",
+  "build": "passed",
+  "api_checks": 80,
+  "expedition_checks": 30,
+  "interface_flows": 9,
+  "pwa_cache": "passed",
+  "http_and_production_permissions": "passed",
+  "database_restart": "passed",
+  "sqlite_import": [
+    "dados legados e mídia",
+    "arquivo de origem preservado",
+    "destino com dados protegido",
+    "transação revertida em caso de erro"
+  ]
+}
